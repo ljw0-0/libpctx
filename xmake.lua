@@ -1,0 +1,6 @@
+target("pctx")
+    set_kind("headeronly")
+    add_headerfiles("pctx.h")
+    add_includedirs(".", {public = true})
+    add_rules("utils.install.cmake_importfiles")
+    add_rules("utils.install.pkgconfig_importfiles")

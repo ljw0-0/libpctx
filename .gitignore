@@ -1,3 +1,10 @@
+# VS Code
+.vscode
+
+# Xmake
+build/
+.xmake/
+
 # Prerequisites
 *.d
 
