@@ -5,7 +5,7 @@
 typedef struct {
     void *(*alloc)(size_t);
     void *(*realloc)(void *, size_t);
-    void (*free)();
+    void (*free)(void *);
 } pctx_t;
 
 #endif /* LIBPCTX_H */
